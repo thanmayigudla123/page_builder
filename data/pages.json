@@ -1,0 +1,779 @@
+[
+  {
+    "id": "home",
+    "title": "Next-Gen Visual Landing Page",
+    "theme": "dark",
+    "sections": [
+      {
+        "id": "sec-cards-1",
+        "type": "cards",
+        "variant": "feature",
+        "styles": {
+          "paddingTop": "pt-16",
+          "paddingBottom": "pb-16",
+          "bgColor": "#0f172a",
+          "textColor": "#e2e8f0",
+          "columns": "3",
+          "cardBg": "#1e293b",
+          "cardBorder": "#334155",
+          "cardShadow": "shadow-xl",
+          "cardHover": "hover:-translate-y-2"
+        },
+        "content": {
+          "sectionTitle": "Powerful Visual Tools",
+          "sectionSubtitle": "Everything you need to craft high-converting layouts, components, and interactive templates.",
+          "cards": [
+            {
+              "id": "card-1",
+              "title": "Inline Editing",
+              "description": "Click any element to modify content directly on canvas. Double click headers, subtitles or buttons to edit.",
+              "icon": "Layout",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            },
+            {
+              "id": "card-2",
+              "title": "Advanced Property Panel",
+              "description": "Complete Elementor-like dashboard on the right sidebar. Adjust font weight, letter spacing, backgrounds, padding, and alignments.",
+              "icon": "Sliders",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            },
+            {
+              "id": "card-3",
+              "title": "Static Publisher Backend",
+              "description": "Publish your designs with one click. The Node.js compiler spits out optimized standalone HTML with full responsive support.",
+              "icon": "Cpu",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sec-cta-1",
+        "type": "cta",
+        "variant": "centered",
+        "styles": {
+          "paddingTop": "pt-12",
+          "paddingBottom": "pb-12",
+          "bgGradient": "linear-gradient(90deg, #6366f1 0%, #a855f7 100%)",
+          "textColor": "#ffffff",
+          "align": "center"
+        },
+        "content": {
+          "title": "Ready to build something amazing?",
+          "subtitle": "Explore templates, drag elements in, export clean JSON, or host it with our static API publisher.",
+          "btn": {
+            "text": "Create Your Account Now",
+            "url": "#",
+            "target": "_self",
+            "variant": "solid-white",
+            "size": "xl",
+            "radius": "rounded-lg"
+          }
+        }
+      },
+      {
+        "type": "hero",
+        "variant": "gradient",
+        "styles": {
+          "paddingTop": "pt-24",
+          "paddingBottom": "pb-24",
+          "bgGradient": "linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%)",
+          "textColor": "#ffffff",
+          "align": "center",
+          "titleSize": "text-6xl",
+          "titleWeight": "font-extrabold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Supercharge Your Visual Layouts",
+          "subtitle": "The premium visual builder with custom controls, responsive live viewport scales, and static publisher API integrations.",
+          "primaryBtn": {
+            "text": "Start Building",
+            "url": "#",
+            "target": "_self",
+            "variant": "gradient",
+            "size": "lg",
+            "radius": "rounded-full"
+          },
+          "secondaryBtn": {
+            "text": "Learn More",
+            "url": "#",
+            "target": "_blank",
+            "variant": "outline",
+            "size": "lg",
+            "radius": "rounded-full"
+          }
+        },
+        "id": "sec-hero-1779866712824"
+      },
+      {
+        "type": "hero",
+        "variant": "split",
+        "styles": {
+          "paddingTop": "pt-20",
+          "paddingBottom": "pb-20",
+          "bgColor": "#0f172a",
+          "textColor": "#ffffff",
+          "titleSize": "text-5xl",
+          "titleWeight": "font-bold",
+          "subtitleSize": "text-base",
+          "imgRadius": "1rem"
+        },
+        "content": {
+          "title": "Modern Dashboards for High-Growth Teams",
+          "subtitle": "Build SaaS mockups, visual sections, galleries, and custom contact channels with zero coding overhead.",
+          "primaryBtn": {
+            "text": "Get Started",
+            "url": "#",
+            "target": "_self",
+            "variant": "primary",
+            "size": "md",
+            "radius": "rounded-lg"
+          },
+          "secondaryBtn": {
+            "text": "Book Demo",
+            "url": "#",
+            "target": "_self",
+            "variant": "secondary",
+            "size": "md",
+            "radius": "rounded-lg"
+          },
+          "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80"
+        },
+        "id": "sec-hero-1779866718082"
+      },
+      {
+        "type": "hero",
+        "variant": "video",
+        "styles": {
+          "paddingTop": "pt-32",
+          "paddingBottom": "pb-32",
+          "bgColor": "#020617",
+          "textColor": "#ffffff",
+          "align": "center",
+          "titleSize": "text-6xl",
+          "titleWeight": "font-extrabold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Experience Webflow-Grade Visual Layouts",
+          "subtitle": "Sleek, fluid, and robust styling engine supporting gradients, interactive video embeds, and base64 local files.",
+          "primaryBtn": {
+            "text": "Watch Video",
+            "url": "#",
+            "target": "_self",
+            "variant": "gradient",
+            "size": "lg",
+            "radius": "rounded-md"
+          },
+          "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        "id": "sec-hero-1779866718928"
+      },
+      {
+        "type": "hero",
+        "variant": "centered",
+        "styles": {
+          "paddingTop": "pt-28",
+          "paddingBottom": "pb-28",
+          "bgColor": "#ffffff",
+          "textColor": "#0f172a",
+          "align": "center",
+          "titleSize": "text-5xl",
+          "titleWeight": "font-bold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Simple. Modular. Incredibly Fast.",
+          "subtitle": "A clean typographic layout focusing on conversion, speed, and standard readability metrics.",
+          "primaryBtn": {
+            "text": "Start for Free",
+            "url": "#",
+            "target": "_self",
+            "variant": "primary",
+            "size": "lg",
+            "radius": "rounded-md"
+          }
+        },
+        "id": "sec-hero-1779866719671"
+      },
+      {
+        "type": "hero",
+        "variant": "video",
+        "styles": {
+          "paddingTop": "pt-8",
+          "paddingBottom": "pb-32",
+          "bgColor": "#020617",
+          "textColor": "#ffffff",
+          "align": "center",
+          "titleSize": "text-6xl",
+          "titleWeight": "font-extrabold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Experience Webflow-Grade Visual Layouts",
+          "subtitle": "Sleek, fluid, and robust styling engine supporting gradients, interactive video embeds, and base64 local files.",
+          "primaryBtn": {
+            "text": "Watch Video",
+            "url": "#",
+            "target": "_self",
+            "variant": "gradient",
+            "size": "lg",
+            "radius": "rounded-md"
+          },
+          "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        "id": "sec-hero-1779866760416"
+      },
+      {
+        "type": "hero",
+        "variant": "gradient",
+        "styles": {
+          "paddingTop": "pt-24",
+          "paddingBottom": "pb-24",
+          "bgGradient": "linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%)",
+          "textColor": "#ffffff",
+          "align": "center",
+          "titleSize": "text-6xl",
+          "titleWeight": "font-extrabold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Supercharge Your Visual Layouts",
+          "subtitle": "The premium visual builder with custom controls, responsive live viewport scales, and static publisher API integrations.",
+          "primaryBtn": {
+            "text": "Start Building",
+            "url": "#",
+            "target": "_self",
+            "variant": "gradient",
+            "size": "lg",
+            "radius": "rounded-full"
+          },
+          "secondaryBtn": {
+            "text": "Learn More",
+            "url": "#",
+            "target": "_blank",
+            "variant": "outline",
+            "size": "lg",
+            "radius": "rounded-full"
+          }
+        },
+        "id": "sec-hero-1779866969256"
+      },
+      {
+        "type": "hero",
+        "variant": "centered",
+        "styles": {
+          "paddingTop": "pt-28",
+          "paddingBottom": "pb-28",
+          "bgColor": "#ffffff",
+          "textColor": "#0f172a",
+          "align": "center",
+          "titleSize": "text-5xl",
+          "titleWeight": "font-bold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Simple. Modular. Incredibly Fast.",
+          "subtitle": "A clean typographic layout focusing on conversion, speed, and standard readability metrics.",
+          "primaryBtn": {
+            "text": "Start for Free",
+            "url": "#",
+            "target": "_self",
+            "variant": "primary",
+            "size": "lg",
+            "radius": "rounded-md"
+          }
+        },
+        "id": "sec-hero-1779866980691"
+      },
+      {
+        "type": "hero",
+        "variant": "split",
+        "styles": {
+          "paddingTop": "pt-20",
+          "paddingBottom": "pb-20",
+          "bgColor": "#0f172a",
+          "textColor": "#ffffff",
+          "titleSize": "text-5xl",
+          "titleWeight": "font-bold",
+          "subtitleSize": "text-base",
+          "imgRadius": "1rem"
+        },
+        "content": {
+          "title": "Modern Dashboards for High-Growth Teams",
+          "subtitle": "Build SaaS mockups, visual sections, galleries, and custom contact channels with zero coding overhead.",
+          "primaryBtn": {
+            "text": "Get Started",
+            "url": "#",
+            "target": "_self",
+            "variant": "primary",
+            "size": "md",
+            "radius": "rounded-lg"
+          },
+          "secondaryBtn": {
+            "text": "Book Demo",
+            "url": "#",
+            "target": "_self",
+            "variant": "secondary",
+            "size": "md",
+            "radius": "rounded-lg"
+          },
+          "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80"
+        },
+        "id": "sec-hero-1779866983437"
+      },
+      {
+        "type": "hero",
+        "variant": "gradient",
+        "styles": {
+          "paddingTop": "pt-8",
+          "paddingBottom": "pb-8",
+          "bgGradient": "linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%)",
+          "textColor": "#ffffff",
+          "align": "center",
+          "titleSize": "text-6xl",
+          "titleWeight": "font-extrabold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Supercharge Your Visual Layouts",
+          "subtitle": "The premium visual builder with custom controls, responsive live viewport scales, and static publisher API integrations.",
+          "primaryBtn": {
+            "text": "Start Building",
+            "url": "#",
+            "target": "_self",
+            "variant": "gradient",
+            "size": "lg",
+            "radius": "rounded-full"
+          },
+          "secondaryBtn": {
+            "text": "Learn More",
+            "url": "#",
+            "target": "_blank",
+            "variant": "outline",
+            "size": "lg",
+            "radius": "rounded-full"
+          }
+        },
+        "id": "sec-hero-1779867001696"
+      },
+      {
+        "type": "cards",
+        "variant": "testimonial",
+        "styles": {
+          "paddingTop": "pt-16",
+          "paddingBottom": "pb-16",
+          "bgColor": "#0f172a",
+          "textColor": "#e2e8f0",
+          "columns": "3",
+          "cardBg": "#1e293b",
+          "cardBorder": "#334155",
+          "cardShadow": "shadow-md",
+          "cardHover": "hover:scale-[1.02]"
+        },
+        "content": {
+          "sectionTitle": "Loved by Creators Globally",
+          "sectionSubtitle": "Here is what industry professionals have to say about our page editor.",
+          "cards": [
+            {
+              "id": "test-1",
+              "title": "Sarah Jenkins",
+              "description": "This is the most fluid builder experience I have encountered. The backend compiler generates exceptionally clean HTML!",
+              "icon": "Quote",
+              "role": "Product Designer",
+              "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80"
+            },
+            {
+              "id": "test-2",
+              "title": "Alex Rivera",
+              "description": "Being able to paste the raw design JSON directly into our Node/React stack cuts development timelines by 75%. Highly recommended.",
+              "icon": "Quote",
+              "role": "Fullstack Lead",
+              "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+            },
+            {
+              "id": "test-3",
+              "title": "Kenji Sato",
+              "description": "Incredible dashboard experience! The responsive scaling feature is highly accurate, allowing us to align elements in minutes.",
+              "icon": "Quote",
+              "role": "SaaS Founder",
+              "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80"
+            }
+          ]
+        },
+        "id": "sec-cards-1779867151774"
+      },
+      {
+        "type": "cards",
+        "variant": "testimonial",
+        "styles": {
+          "paddingTop": "pt-8",
+          "paddingBottom": "pb-8",
+          "bgColor": "#0f172a",
+          "textColor": "#e2e8f0",
+          "columns": "3",
+          "cardBg": "#1e293b",
+          "cardBorder": "#334155",
+          "cardShadow": "shadow-md",
+          "cardHover": "hover:scale-[1.02]"
+        },
+        "content": {
+          "sectionTitle": "Loved by Creators Globally",
+          "sectionSubtitle": "Here is what industry professionals have to say about our page editor.",
+          "cards": [
+            {
+              "id": "test-1",
+              "title": "Sarah Jenkins",
+              "description": "This is the most fluid builder experience I have encountered. The backend compiler generates exceptionally clean HTML!",
+              "icon": "Quote",
+              "role": "Product Designer",
+              "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80"
+            },
+            {
+              "id": "test-2",
+              "title": "Alex Rivera",
+              "description": "Being able to paste the raw design JSON directly into our Node/React stack cuts development timelines by 75%. Highly recommended.",
+              "icon": "Quote",
+              "role": "Fullstack Lead",
+              "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+            },
+            {
+              "id": "test-3",
+              "title": "Kenji Sato",
+              "description": "Incredible dashboard experience! The responsive scaling feature is highly accurate, allowing us to align elements in minutes.",
+              "icon": "Quote",
+              "role": "SaaS Founder",
+              "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80"
+            }
+          ]
+        },
+        "id": "sec-cards-1779867152647"
+      },
+      {
+        "type": "hero",
+        "variant": "video",
+        "styles": {
+          "paddingTop": "pt-32",
+          "paddingBottom": "pb-32",
+          "bgColor": "#020617",
+          "textColor": "#ffffff",
+          "align": "center",
+          "titleSize": "text-6xl",
+          "titleWeight": "font-extrabold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Experience Webflow-Grade Visual Layouts",
+          "subtitle": "Sleek, fluid, and robust styling engine supporting gradients, interactive video embeds, and base64 local files.",
+          "primaryBtn": {
+            "text": "Watch Video",
+            "url": "#",
+            "target": "_self",
+            "variant": "gradient",
+            "size": "lg",
+            "radius": "rounded-md"
+          },
+          "videoUrl": "https://youtu.be/NlSd9HhTdc4?si=Q3_CGXqAxeEizmWY"
+        },
+        "id": "sec-hero-1779867294748"
+      },
+      {
+        "type": "hero",
+        "variant": "gradient",
+        "styles": {
+          "paddingTop": "pt-24",
+          "paddingBottom": "pb-24",
+          "bgGradient": "linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%)",
+          "textColor": "#ffffff",
+          "align": "center",
+          "titleSize": "text-6xl",
+          "titleWeight": "font-extrabold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Supercharge Your Visual Layouts",
+          "subtitle": "The premium visual builder with custom controls, responsive live viewport scales, and static publisher API integrations.",
+          "primaryBtn": {
+            "text": "Start Building",
+            "url": "#",
+            "target": "_self",
+            "variant": "gradient",
+            "size": "lg",
+            "radius": "rounded-full"
+          },
+          "secondaryBtn": {
+            "text": "Learn More",
+            "url": "#",
+            "target": "_blank",
+            "variant": "outline",
+            "size": "lg",
+            "radius": "rounded-full"
+          }
+        },
+        "id": "sec-hero-1779867636939"
+      },
+      {
+        "type": "hero",
+        "variant": "centered",
+        "styles": {
+          "paddingTop": "pt-28",
+          "paddingBottom": "pb-28",
+          "bgColor": "#ffffff",
+          "textColor": "#0f172a",
+          "align": "center",
+          "titleSize": "text-5xl",
+          "titleWeight": "font-bold",
+          "subtitleSize": "text-lg"
+        },
+        "content": {
+          "title": "Simple. Modular. Incredibly Fast.",
+          "subtitle": "A clean typographic layout focusing on conversion, speed, and standard readability metrics.",
+          "primaryBtn": {
+            "text": "Start for Free",
+            "url": "#",
+            "target": "_self",
+            "variant": "primary",
+            "size": "lg",
+            "radius": "rounded-md"
+          }
+        },
+        "id": "sec-hero-1779867819785"
+      },
+      {
+        "type": "cards",
+        "variant": "feature",
+        "styles": {
+          "paddingTop": "pt-16",
+          "paddingBottom": "pb-16",
+          "bgColor": "#0f172a",
+          "textColor": "#e2e8f0",
+          "columns": "3",
+          "cardBg": "#1e293b",
+          "cardBorder": "#334155",
+          "cardShadow": "shadow-xl",
+          "cardHover": "hover:-translate-y-2 hover:shadow-indigo-500/10"
+        },
+        "content": {
+          "sectionTitle": "Built for High Performance",
+          "sectionSubtitle": "Everything you need to launch beautiful conversion funnels with clean code structures.",
+          "cards": [
+            {
+              "id": "card-feat-1",
+              "title": "Sleek UI Panel",
+              "description": "Vercel-inspired dashboard that looks incredible and helps you focus on high-fidelity visual building.",
+              "icon": "Layout",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            },
+            {
+              "id": "card-feat-2",
+              "title": "Inline Editing",
+              "description": "Change content directly inside the center canvas without jumping around in forms or dialogs.",
+              "icon": "Edit2",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            },
+            {
+              "id": "card-feat-3",
+              "title": "Custom CSS Control",
+              "description": "Control backgrounds, borders, layouts, buttons, typography, and responsive visibility classes.",
+              "icon": "Sliders",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            }
+          ]
+        },
+        "id": "sec-cards-1779867821747"
+      },
+      {
+        "type": "cards",
+        "variant": "pricing",
+        "styles": {
+          "paddingTop": "pt-16",
+          "paddingBottom": "pb-16",
+          "bgColor": "#020617",
+          "textColor": "#ffffff",
+          "columns": "3",
+          "cardBg": "#0f172a",
+          "cardBorder": "#1e293b",
+          "cardShadow": "shadow-2xl",
+          "cardHover": "hover:border-indigo-500/50"
+        },
+        "content": {
+          "sectionTitle": "Simple, Flexible Pricing Plans",
+          "sectionSubtitle": "Choose the plan that suits your growth velocity.",
+          "cards": [
+            {
+              "id": "price-1",
+              "title": "Starter Plan",
+              "description": "Perfect for exploring templates, testing visual layouts, and exporting JSON.",
+              "icon": "Zap",
+              "price": "$0",
+              "features": [
+                "Unlimited Projects",
+                "Standard Presets",
+                "Base64 Embeds",
+                "Community Support"
+              ],
+              "btnText": "Start Free",
+              "btnUrl": "#"
+            },
+            {
+              "id": "price-2",
+              "title": "Growth Plan",
+              "description": "Ideal for small agencies, startups, and visual designers compiling static files.",
+              "icon": "Rocket",
+              "price": "$29",
+              "features": [
+                "Everything in Free",
+                "Express Backend Save",
+                "Static File Compilation",
+                "10MB Image Uploads"
+              ],
+              "btnText": "Get Started",
+              "btnUrl": "#"
+            },
+            {
+              "id": "price-3",
+              "title": "Enterprise Plan",
+              "description": "Enterprise grade static hosting, custom Tailwind variables, and dedicated support.",
+              "icon": "Shield",
+              "price": "$99",
+              "features": [
+                "Everything in Growth",
+                "Custom Domains",
+                "Static Site Hosting",
+                "Priority Slack Support"
+              ],
+              "btnText": "Contact Sales",
+              "btnUrl": "#"
+            }
+          ]
+        },
+        "id": "sec-cards-1779867822939"
+      },
+      {
+        "type": "hero",
+        "variant": "split",
+        "styles": {
+          "paddingTop": "pt-20",
+          "paddingBottom": "pb-20",
+          "bgColor": "#0f172a",
+          "textColor": "#ffffff",
+          "titleSize": "text-5xl",
+          "titleWeight": "font-bold",
+          "subtitleSize": "text-base",
+          "imgRadius": "1rem"
+        },
+        "content": {
+          "title": "Modern Dashboards for High-Growth Teams",
+          "subtitle": "Build SaaS mockups, visual sections, galleries, and custom contact channels with zero coding overhead.",
+          "primaryBtn": {
+            "text": "Get Started",
+            "url": "#",
+            "target": "_self",
+            "variant": "primary",
+            "size": "md",
+            "radius": "rounded-lg"
+          },
+          "secondaryBtn": {
+            "text": "Book Demo",
+            "url": "#",
+            "target": "_self",
+            "variant": "secondary",
+            "size": "md",
+            "radius": "rounded-lg"
+          },
+          "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80"
+        },
+        "id": "sec-hero-1779867833004"
+      },
+      {
+        "type": "hero",
+        "variant": "split",
+        "styles": {
+          "paddingTop": "pt-20",
+          "paddingBottom": "pb-20",
+          "bgColor": "#0f172a",
+          "textColor": "#ffffff",
+          "titleSize": "text-5xl",
+          "titleWeight": "font-bold",
+          "subtitleSize": "text-base",
+          "imgRadius": "1rem"
+        },
+        "content": {
+          "title": "Modern Dashboards for High-Growth Teams",
+          "subtitle": "Build SaaS mockups, visual sections, galleries, and custom contact channels with zero coding overhead.",
+          "primaryBtn": {
+            "text": "Get Started",
+            "url": "#",
+            "target": "_self",
+            "variant": "primary",
+            "size": "md",
+            "radius": "rounded-lg"
+          },
+          "secondaryBtn": {
+            "text": "Book Demo",
+            "url": "#",
+            "target": "_self",
+            "variant": "secondary",
+            "size": "md",
+            "radius": "rounded-lg"
+          },
+          "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80"
+        },
+        "id": "sec-hero-1780035609299"
+      },
+      {
+        "type": "cards",
+        "variant": "feature",
+        "styles": {
+          "paddingTop": "pt-16",
+          "paddingBottom": "pb-16",
+          "bgColor": "#0f172a",
+          "textColor": "#e2e8f0",
+          "columns": "3",
+          "cardBg": "#1e293b",
+          "cardBorder": "#334155",
+          "cardShadow": "shadow-xl",
+          "cardHover": "hover:-translate-y-2 hover:shadow-indigo-500/10"
+        },
+        "content": {
+          "sectionTitle": "Built for High Performance",
+          "sectionSubtitle": "Everything you need to launch beautiful conversion funnels with clean code structures.",
+          "cards": [
+            {
+              "id": "card-feat-1",
+              "title": "Sleek UI Panel",
+              "description": "Vercel-inspired dashboard that looks incredible and helps you focus on high-fidelity visual building.",
+              "icon": "Layout",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            },
+            {
+              "id": "card-feat-2",
+              "title": "Inline Editing",
+              "description": "Change content directly inside the center canvas without jumping around in forms or dialogs.",
+              "icon": "Edit2",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            },
+            {
+              "id": "card-feat-3",
+              "title": "Custom CSS Control",
+              "description": "Control backgrounds, borders, layouts, buttons, typography, and responsive visibility classes.",
+              "icon": "Sliders",
+              "btnText": "Learn More",
+              "btnUrl": "#"
+            }
+          ]
+        },
+        "id": "sec-cards-1780035638301"
+      }
+    ]
+  }
+]
